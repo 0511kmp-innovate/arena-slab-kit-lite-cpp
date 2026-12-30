@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "006-zero-alloc-bump-arena-and",
+  "repoNumber": 6,
+  "stack": "cpp",
+  "edition": "lite",
+  "pipelineStages": [
+    "Allocator API",
+    "arena/slab core",
+    "alignment layer",
+    "safe wrapper"
+  ],
+  "verificationStrategy": "Alignment/bounds tests; sanitizers; throughput/fragmentation benchmarks",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
